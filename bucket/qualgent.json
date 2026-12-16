@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "description": "QualGent CLI: build and sign mobile apps",
+  "homepage": "https://cli.qualgent.ai",
+  "architecture": {
+    "64bit": {
+      "url": "https://cli.qualgent.ai/v0.1.0/qg-0.1.0-x86_64-pc-windows-gnu.zip",
+      "hash": "3bf0fb2034ee753ef7903da54f002da72d4f2d848f3d744c77e610abc1ff77d0"
+    }
+  },
+  "bin": ["qg.exe", "qualgent.exe"],
+  "checkver": {
+    "url": "https://cli.qualgent.ai/latest.json",
+    "jsonpath": "$.version"
+  }
+}
